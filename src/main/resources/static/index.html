@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Meu Condomínio | Gestão simples</title>
+	<style>
+		:root{--navy:#102a43;--blue:#1976d2;--cyan:#eaf6ff;--text:#243b53;--muted:#627d98;--line:#d9e2ec;--white:#fff;--green:#1f9d70}
+		*{box-sizing:border-box} body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--text);background:#f7fafc;line-height:1.5}
+		.topbar{height:5px;background:linear-gradient(90deg,var(--blue),#48cae4)} header{background:var(--white);border-bottom:1px solid var(--line)}
+		nav{max-width:1180px;margin:auto;height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;color:var(--navy)}
+		.brand-mark{width:40px;height:40px;border-radius:11px;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:0 7px 15px #1976d233}.links{display:flex;align-items:center;gap:28px}.links a{color:var(--muted);text-decoration:none;font-size:14px}.links a:hover{color:var(--blue)}.btn{border:0;border-radius:8px;padding:12px 19px;background:var(--blue);color:#fff;font-weight:700;cursor:pointer}.btn:hover{background:#125eaa}.btn.outline{color:var(--blue);background:transparent;border:1px solid #b8d4ef}
+		.hero{max-width:1180px;margin:0 auto;padding:84px 24px 72px;display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}.eyebrow{color:var(--blue);font-size:13px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.hero h1{font-size:clamp(38px,5vw,61px);line-height:1.08;margin:16px 0;color:var(--navy);letter-spacing:-2px}.hero h1 span{color:var(--blue)}.hero p{font-size:18px;color:var(--muted);max-width:540px;margin:0 0 30px}.actions{display:flex;gap:13px;flex-wrap:wrap}.hero-card{position:relative;background:var(--navy);border-radius:22px;padding:28px;color:#fff;box-shadow:0 22px 45px #102a4330;overflow:hidden}.hero-card:before{content:"";position:absolute;width:210px;height:210px;border-radius:50%;background:#1976d255;right:-70px;top:-75px}.card-head{display:flex;justify-content:space-between;align-items:center;position:relative}.card-head small{color:#b7d8f6}.card-head strong{font-size:16px}.balance{margin:31px 0}.balance small{color:#9fb3c8}.balance h2{font-size:35px;margin:5px 0}.pill{display:inline-block;background:#d8f8ed;color:#147b58;border-radius:20px;padding:4px 10px;font-size:12px;font-weight:700}.payments{background:#fff;color:var(--text);border-radius:14px;padding:17px}.payments h3{font-size:14px;margin:0 0 14px}.payment{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid #edf2f7;font-size:13px}.payment span{color:var(--muted)}
+		.section{background:var(--white);padding:74px 24px}.section-inner{max-width:1180px;margin:auto;text-align:center}.section h2{font-size:32px;color:var(--navy);margin:0 0 10px}.section-intro{color:var(--muted);margin:0 auto 40px;max-width:570px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;text-align:left}.feature{padding:27px;border:1px solid var(--line);border-radius:14px;background:#fff}.icon{width:45px;height:45px;display:grid;place-items:center;border-radius:12px;background:var(--cyan);color:var(--blue);font-size:21px;margin-bottom:17px}.feature h3{margin:0 0 7px;color:var(--navy);font-size:18px}.feature p{margin:0;color:var(--muted);font-size:14px}.cta{max-width:1180px;margin:55px auto 70px;padding:42px 50px;border-radius:18px;background:#eaf6ff;display:flex;align-items:center;justify-content:space-between;gap:24px}.cta h2{color:var(--navy);margin:0 0 6px;font-size:26px}.cta p{margin:0;color:var(--muted)}footer{padding:28px 24px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}footer div{max-width:1180px;margin:auto;display:flex;justify-content:space-between}
+		@media(max-width:760px){nav{height:auto;padding:17px 20px}.links a{display:none}.hero{padding:55px 20px;display:block}.hero-card{margin-top:45px}.section{padding:55px 20px}.features{grid-template-columns:1fr}.cta{margin:35px 20px 45px;padding:30px;display:block}.cta .btn{margin-top:20px}footer div{display:block}footer span{display:block;margin-top:8px}}
+	</style>
+</head>
+<body>
+	<div class="topbar"></div>
+	<header><nav>
+		<div class="brand"><div class="brand-mark">⌂</div>Meu Condomínio</div>
+		<div class="links"><a href="#recursos">Recursos</a><a href="#sobre">Sobre nós</a><a href="#contato">Contato</a><button class="btn outline">Entrar</button></div>
+	</nav></header>
+	<main>
+		<section class="hero" id="sobre">
+			<div><div class="eyebrow">Gestão condominial inteligente</div><h1>Seu condomínio mais <span>simples e organizado.</span></h1><p>Uma plataforma completa para administrar despesas, avisos e a rotina do seu condomínio com transparência e tranquilidade.</p><div class="actions"><button class="btn">Começar agora&nbsp; →</button><button class="btn outline">Conheça a plataforma</button></div></div>
+			<div class="hero-card"><div class="card-head"><strong>Visão geral</strong><small>Maio de 2024</small></div><div class="balance"><small>Saldo em caixa</small><h2>R$ 24.680,00</h2><span class="pill">↑ 8,4% este mês</span></div><div class="payments"><h3>Últimas movimentações</h3><div class="payment"><span>Manutenção elevadores</span><b>− R$ 1.250</b></div><div class="payment"><span>Taxas condominiais</span><b style="color:var(--green)">+ R$ 8.400</b></div><div class="payment"><span>Limpeza e conservação</span><b>− R$ 980</b></div></div></div>
+		</section>
+		<section class="section" id="recursos"><div class="section-inner"><h2>Tudo o que seu condomínio precisa</h2><p class="section-intro">Ferramentas pensadas para facilitar a administração e aproximar moradores e síndicos.</p><div class="features"><article class="feature"><div class="icon">▣</div><h3>Finanças transparentes</h3><p>Acompanhe receitas, despesas e prestações de contas em um só lugar.</p></article><article class="feature"><div class="icon">♧</div><h3>Comunicação eficiente</h3><p>Envie comunicados e mantenha todos informados sobre o condomínio.</p></article><article class="feature"><div class="icon">✓</div><h3>Rotina organizada</h3><p>Gerencie reservas, chamados e tarefas sem perder nenhum detalhe.</p></article></div></div></section>
+		<section class="cta" id="contato"><div><h2>Pronto para modernizar sua gestão?</h2><p>Tenha mais controle, segurança e tempo para o que realmente importa.</p></div><button class="btn">Fale com a gente&nbsp; →</button></section>
+	</main>
+	<footer><div><b>© 2024 Meu Condomínio</b><span>Gestão feita para viver melhor.</span></div></footer>
+</body>
+</html>
